@@ -21,7 +21,7 @@ the doors and intro pages from this change.
 photograph. `previous-story-artwork.json` preserves all 78 former placements for
 reference/recovery. Source masters and old app assets were not deleted. Unreferenced
 assets still occupy bundle space; this change reduces reading interruptions, not
-application download size. The nine new WebP copies total about 3.4 MiB.
+application download size. The nine new WebP copies total 2,989,052 bytes (2.85 MiB).
 
 See [SKETCH_IDEAS.md](SKETCH_IDEAS.md) for optional future subjects and omissions.
 The Can Opener's existing header blueprint stays at its authored location. Library
