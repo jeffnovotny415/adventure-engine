@@ -1,6 +1,23 @@
 # Paths of Wonder illustration rules
 
-These rules record Jeff's artwork direction from September 23, 2026.
+## Current story-art selection — December 1, 2026
+
+Inside the stories, use only static, polished artwork derived from Jeff and Ollie's
+original drawings. Keep the Can Opener blueprint and sketch-based introduction
+portraits/spec diagrams. Remove generated narrative scenes and in-story motion
+from reading placements. Do not fill gaps with new generated concepts: list useful
+subjects for Jeff and Ollie to sketch first.
+
+This restriction does **not** apply to the approved library covers, opening doors,
+door animations, or intro/welcome pages. Those stay unchanged.
+
+`sketch-only-2026-12-01/provenance.json` identifies the original photographs and
+approved masters used in the reader. The previous placement manifest is archived
+alongside it; all previous art assets remain available. Written notes alone are
+not treated as original drawings. Unassigned sketches stay unassigned.
+
+The sections below record earlier approvals and visual continuity, not permission
+to reintroduce the retired narrative illustrations or motion into the stories.
 
 ## Reader's hero
 

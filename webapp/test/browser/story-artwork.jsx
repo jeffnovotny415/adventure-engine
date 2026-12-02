@@ -38,6 +38,9 @@ export function Fixture() {
     passageStorage={passageStorage.current}
     textScale={scale} onTextScaleChange={setScale} readingStyle={style} onReadingStyleChange={patch => setStyle({...style,...patch})}
     nativeReading={{textScale:systemScale,voiceOver:query.has('continuous')}}
+    initialReadingPosition={query.has('savedParagraph') ? {
+      paragraph: Number(query.get('savedParagraph')), offset: 0, illustration: query.get('savedIllustration'),
+    } : null}
     onReadingPositionChange={value => { anchor.current = value; window.fixtureAnchor = value; }} /></div></ArtworkReviewContext>;
 }
 createRoot(document.getElementById('root')).render(<Fixture />);

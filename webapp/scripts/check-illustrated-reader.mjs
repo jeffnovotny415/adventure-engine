@@ -15,7 +15,7 @@ try {
       await new Promise(resolve => { releaseImage = resolve; });
       await route.continue();
     }, { times: 1 });
-    await page.goto(`${base}/test/browser/story-artwork.html?scene=scene_001&animated`, { waitUntil: 'domcontentloaded' });
+    await page.goto(`${base}/test/browser/story-artwork.html?scene=scene_036&animated`, { waitUntil: 'domcontentloaded' });
     await page.locator('.page-status').waitFor();
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(150);
@@ -35,7 +35,7 @@ try {
     await page.waitForTimeout(500);
     assert.equal(await page.locator('.page-status').getAttribute('data-page'), '2');
     assert.equal(await page.locator('.page-turn-overlay').count(), 0);
-    for (const scene of ['scene_006', 'scene_036', 'scene_066']) {
+    for (const scene of ['scene_006', 'scene_036', 'scene_054']) {
       await page.goto(`${base}/test/browser/story-artwork.html?scene=${scene}&large`);
       await page.locator('.page-status').waitFor();
       await page.evaluate(() => document.fonts.ready);

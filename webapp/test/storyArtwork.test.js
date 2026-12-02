@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import artwork from '../src/content/story_artwork.json' with { type: 'json' };
+import provenance from '../../artwork/sketch-only-2026-12-01/provenance.json' with { type: 'json' };
 import story from '../src/data/stories/the_can_opener.json' with { type: 'json' };
 import mage from '../src/data/stories/summoned_mage.json' with { type: 'json' };
 import spaceWalker from '../src/data/stories/space_walker.json' with { type: 'json' };
@@ -39,4 +40,16 @@ test('zoom follows the pinch focal point, bounds panning and returns exactly to 
   assert.deepEqual(boundView({scale:2,x:999,y:-999}, size), {scale:2,x:200,y:-150});
   assert.deepEqual(boundView({...zoom,scale:1}, size), {scale:1,x:0,y:0});
   assert.equal(boundView({scale:100,x:0,y:0},size).scale,5);
+});
+
+test('in-story inserts have an original sketch and approved master, with no narrative or animated placements', () => {
+  for (const placements of Object.values(artwork)) for (const item of placements) {
+    const source = provenance[item.src];
+    assert.ok(source, `Missing sketch provenance: ${item.src}`);
+    for (const path of [source.sketch, source.master]) {
+      assert.ok(existsSync(new URL(`../../${path}`, import.meta.url)), path);
+    }
+    assert.equal(item.kind, 'specs');
+    assert.equal(item.motion, undefined);
+  }
 });

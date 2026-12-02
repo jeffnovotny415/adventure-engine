@@ -1,0 +1,70 @@
+{
+  "/images/stories/the_can_opener/illustrations/construction-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/construction-bot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/6-Photo-6.jpg"
+  },
+  "/images/stories/the_can_opener/illustrations/load-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/load-bot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/3-Photo-3.jpg"
+  },
+  "/images/stories/the_can_opener/illustrations/close-range-security-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/close-range-security-bot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/1-Photo-1.jpg"
+  },
+  "/images/stories/the_can_opener/illustrations/long-range-security-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/long-range-security-bot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/2-Photo-2.jpg"
+  },
+  "/images/stories/space_walker/illustrations/genesis-specs.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/01-genesis.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4786.jpg"
+  },
+  "/images/stories/space_walker/illustrations/stasis-specs.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/02-stasis.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4786.jpg"
+  },
+  "/images/stories/space_walker/illustrations/rescue-corps-starship-specs.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/03-rescue-corps-starship.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4787.jpg"
+  },
+  "/images/stories/space_walker/illustrations/shuttle-specs.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/04-shuttle.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4787.jpg"
+  },
+  "/images/stories/the_can_opener/sketches/surveillance-drone.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/07-surveillance-drone.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4788.jpg"
+  },
+  "/images/stories/summoned_mage/sketches/elliana.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/09-elliana.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4789.jpg"
+  },
+  "/images/stories/summoned_mage/sketches/honey.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/11-honey.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4789.jpg"
+  },
+  "/images/stories/summoned_mage/sketches/syphon.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/10-syphon.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4789.jpg"
+  },
+  "/images/stories/space_walker/sketches/captain-aster.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-4/blue-long-eared-character.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/8-Photo-8.jpg"
+  },
+  "/images/stories/space_walker/sketches/percy.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-6/yellow-spiky-character.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/7-Photo-7.jpg"
+  },
+  "/images/stories/space_walker/sketches/energy-core.webp": {
+    "master": "artwork/chapter-headers/2026-09-23-new-sketches/05-energy-core.png",
+    "sketch": "artwork/chapter-headers/2026-09-23-new-sketches/sources/IMG_4787.jpg"
+  },
+  "/images/stories/space_walker/sketches/maintenance-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/small-blue-panel-robot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/4-Photo-4.jpg"
+  },
+  "/images/stories/space_walker/sketches/cargo-bot.webp": {
+    "master": "artwork/chapter-headers/2026-09-21/revision-2/tracked-solar-robot.png",
+    "sketch": "artwork/chapter-headers/2026-09-21/originals/9-Photo-9.jpg"
+  }
+}

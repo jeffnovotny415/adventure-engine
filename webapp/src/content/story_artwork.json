@@ -1,194 +1,6 @@
 {
   "the_can_opener": [
     {
-      "id": "01-garage-lab",
-      "sceneId": "scene_001",
-      "after": "The voice comes from your computer: your trusty AI assistant and friend, Asher.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/01-garage-lab.webp",
-      "alt": "A garage workbench filled with tools, salvaged parts, a backpack, and Asher’s computer.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "02-old-sandwich",
-      "sceneId": "scene_008",
-      "after": "The bot spins around, confused, and the cabinet door on its belly flaps open from the sudden spin. Out falls a screwdriver, a tape measure, and then a very old sandwich, for some reason. That’s when you see it: a panel on its back, right between the shoulders.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/02-old-sandwich.webp",
-      "alt": "A moldy sandwich falls from the Construction Bot’s open tool cabinet with a PLOP.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "03-launcher-mishap",
-      "sceneId": "scene_021",
-      "after": "You stand there with an empty wrist brace and your hair sticking straight up.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/03-launcher-mishap.webp",
-      "alt": "A rock launcher is stuck backward in the wall; a gloved wrist has an empty brace.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "04-wheel-pop",
-      "sceneId": "scene_026",
-      "after": "The rock smashes into the front left wheel, and it pops right off its axle. The Load-Bot tips forward, spins in a slow, sad, comical circle, and crashes onto its face with a BOOM that sets off a car alarm.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/04-wheel-pop.webp",
-      "alt": "The smiling Load-Bot loses a wheel beside the market, with a THWOOM.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "05-shield-cover-me",
-      "sceneId": "scene_033",
-      "after": "The stick skids off the light in a shower of sparks. The shield flickers again, but it holds! The bot hits it over and over, and you push forward behind the shield one step at a time. But you can’t get around it, and you can’t exactly fight with a shield and a thumb.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/05-shield-cover-me.webp",
-      "alt": "A duct-taped armband on the hero’s left forearm, with glowing blue dots and a wired side power pack, projects an energy shield against a Security Bot’s sparking baton.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "06-asher-portable",
-      "sceneId": "scene_041",
-      "after": "“Welcome to the team, Asher Portable.”",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/06-asher-portable.webp",
-      "alt": "Asher Portable: goggles with a clip-on display, camera, earbud, and yellow-bulb signal booster.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "07-magnet-mishap",
-      "sceneId": "scene_044",
-      "after": "A wrench slides across the workbench and sticks to your left ankle. Then a screwdriver. Then a whole handful of bolts.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/07-magnet-mishap.webp",
-      "alt": "Magnet boots stick to the refrigerator and floor plate, with tools clinging to one ankle.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "magnet",
-        "base": "/images/story-motion/magnet-background.webp"
-      }
-    },
-    {
-      "id": "08-stompers",
-      "sceneId": "scene_045",
-      "after": "“The Stompers.”",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/08-stompers.webp",
-      "alt": "The fully covered hero wears goggles and a left-arm shield band and right-arm Wrist Wrock-It while bouncing toward the workbench; the inactive Can Opener lies flat on the wood.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "09-up-the-wall",
-      "sceneId": "scene_047",
-      "after": "Clunk. Clunk. Clunk. You walk up the wall one heavy step at a time, staying in the corner where the bot can’t lean out far enough to aim at you. It knows you’re out there somewhere, so it keeps zapping the mailbox just in case.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/09-up-the-wall.webp",
-      "alt": "The hooded hero climbs a steel wall in magnetic boots, wearing goggles and a left-arm shield band and right-arm Wrist Wrock-It, with the inactive wrench on their belt.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "10-full-loadout",
-      "sceneId": "scene_049",
-      "after": "You look out over {world_name} from the roof. All of your inventions got you here. It’s time to use them to stop whoever is doing this.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/10-full-loadout.webp",
-      "alt": "The fully covered hero rests on a rooftop with a duct-taped shield armband, other inventions, and a blue-eyed Security Bot.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "11-old-cannery",
-      "sceneId": "scene_053",
-      "after": "GRABS AWESOME STRUCTURES. MAKING YOUR NEIGHBORHOOD MINE! The word “MINE” has been crossed out by hand, and “BETTER” is written above it. Under that, in gold letters two feet tall: GAS. WE BLOW YOU AWAY!",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/11-old-cannery.webp",
-      "alt": "The fenced cannery has a rooftop antenna, trucks of broken robots, and gold GAS signs.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "12-under-the-awning",
-      "sceneId": "scene_054",
-      "after": "You catch it with two fingers. Way, WAY too close.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/12-under-the-awning.webp",
-      "alt": "The hooded hero reaches for a falling wrapper beneath an awning, outside a distant drone’s amber search beam, wearing the left-arm shield and right-arm Wrist Wrock-It.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "13-max-office",
-      "sceneId": "scene_056",
-      "after": "“Sir, there is a computer on that desk, and it is unlocked. There is a sticky note on the screen. It says ‘Password: password.’”",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/13-max-office.webp",
-      "alt": "Max’s oversized office has a painting of him shaking hands with himself and a password note.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "14-max-on-stage",
-      "sceneId": "scene_058",
-      "after": "Standing behind the stage, still as statues, are two Security Bots with steady red eyes. One of them is giving the crowd a thumbs-up.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/14-max-on-stage.webp",
-      "alt": "Max Grabs grins on a stage with gold balloons, flying note cards, and Security Bots.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "15-bot-pileup",
-      "sceneId": "scene_060",
-      "after": "You pop one panel. You pop the other. Pull. Pull. Both sets of eyes fade to soft blue.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/15-bot-pileup.webp",
-      "alt": "A Load-Bot and Construction Bot are tangled in a heap, their eyes now blue.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "16-precision",
-      "sceneId": "scene_066",
-      "after": "Every terminal goes dark at once. The Robot Improver 3 makes a sound like a very large balloon letting go, and its lights go out row by row. On the roof, the antenna stops humming.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/16-precision.webp",
-      "alt": "The hooded hero wears goggles and an inactive left-arm shield band and right-arm Wrist Wrock-It while firing a broad blue-white blast from the Can Opener past Max toward the monitors.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "17-neighborhood-safe",
-      "sceneId": "scene_068",
-      "after": "You nod back, and you keep walking.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/17-neighborhood-safe.webp",
-      "alt": "A child pats a peaceful robot and Mrs. Ruiz salutes as the hooded hero walks home wearing goggles and a left-arm shield band and right-arm Wrist Wrock-It.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "18-can-opener-active",
-      "sceneId": "scene_005",
-      "after": "The wrench head shifts with a sharp mechanical click, and a crackling energy blade snaps out along the side of the head like an axe made of lightning.",
-      "kind": "scene",
-      "src": "/images/stories/the_can_opener/illustrations/18-can-opener-active.webp",
-      "alt": "The Can Opener in active mode: steel wrench, copper coils, a blue power core, and an energy axe blade.",
-      "width": 1024,
-      "height": 1536,
-      "motion": {
-        "type": "blade",
-        "base": "/images/story-motion/tool-off.webp"
-      }
-    },
-    {
       "id": "construction-bot",
       "sceneId": "scene_006",
       "after": "It’s a Construction Bot. It’s round and white like a giant egg on two stubby legs, with angry eyebrows over its eyes, a cabinet door on its belly where it keeps its tools, and a big hammer in one hand. Little rocket thrusters on its feet let it hop around a job site. It’s supposed to fix roads. Right now it’s un-fixing one.",
@@ -239,581 +51,98 @@
       "height": 1284
     },
     {
-      "id": "motion-ceiling-dust-018",
-      "sceneId": "scene_018",
-      "after": "The rock goes straight UP, punches a hole in the ceiling, and doesn’t come back down.",
-      "kind": "scene",
-      "src": "/images/story-motion/ceiling-dust.webp",
-      "alt": "Plaster dust trickles from the ceiling hole above an untouched paint can.",
+      "id": "surveillance-drone",
+      "sceneId": "scene_054",
+      "after": "PROPERTY OF M. GRABS. IF FOUND, IT IS STILL MINE.",
+      "kind": "specs",
+      "src": "/images/stories/the_can_opener/sketches/surveillance-drone.webp",
+      "alt": "Surveillance drone diagram with cameras, engines, and the ownership label revealed in this scene.",
       "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "ceiling-dust"
-      }
-    },
-    {
-      "id": "motion-shield-014",
-      "sceneId": "scene_014",
-      "after": "You look at the shield. The blue light fizzles, pops, and dies, and a piece of tape slowly peels off and floats to the ground.",
-      "kind": "scene",
-      "src": "/images/story-motion/shield-tape.webp",
-      "alt": "The left-arm shield goes dark and a loose piece of duct tape falls away.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "shield"
-      }
-    },
-    {
-      "id": "motion-shield-015",
-      "sceneId": "scene_015",
-      "after": "A second later the shield fizzles out and a piece of tape peels off the side. Your arms are tingling all the way up to your elbows, but you made it.",
-      "kind": "scene",
-      "src": "/images/story-motion/shield-tape.webp",
-      "alt": "The left-arm shield goes dark and a loose piece of duct tape falls away.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "shield"
-      }
-    },
-    {
-      "id": "motion-charge-065",
-      "sceneId": "scene_065",
-      "after": "The coils go from blue to white. The wrench head opens wide, lightning starts crawling up and down the handle, and every hair on your arms stands straight up. The whole cannery fills with a rising hum.",
-      "kind": "scene",
-      "src": "/images/story-motion/tool-off.webp",
-      "alt": "White-blue energy builds along the Can Opener’s copper coils.",
-      "width": 1024,
-      "height": 1536,
-      "motion": {
-        "type": "charge"
-      }
-    },
-    {
-      "id": "motion-eyes-intro-006",
-      "sceneId": "scene_006",
-      "after": "Its eyes flicker red, then blue, then red again, like it’s arguing with itself.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-006.webp",
-      "alt": "The full Construction Bot hovers above a broken street with its hammer raised. Its eyes flicker red, blue, then red.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-intro",
-        "eyes": [
-          {
-            "x": 784,
-            "y": 209,
-            "r": 10
-          },
-          {
-            "x": 909,
-            "y": 238,
-            "r": 9
-          }
-        ]
-      }
-    },
-    {
-      "id": "motion-eyes-shutdown-008",
-      "sceneId": "scene_008",
-      "after": "Its eyes fade from angry red to a soft blue, then go dark.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-008.webp",
-      "alt": "The fallen Construction Bot lies beside its detached hammer arm and spilled tools and sandwich. Its eyes turn blue, then dark.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-shutdown",
-        "eyes": [
-          {
-            "x": 1013,
-            "y": 367,
-            "r": 11
-          },
-          {
-            "x": 1045,
-            "y": 496,
-            "r": 11
-          }
-        ]
-      }
-    },
-    {
-      "id": "motion-eyes-shutdown-009",
-      "sceneId": "scene_009",
-      "after": "Its eyes fade from angry red to a soft blue, then go dark.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-009.webp",
-      "alt": "The Construction Bot slumps against the curb with a damaged knee and head housing. Its eyes turn blue, then dark.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-shutdown",
-        "eyes": [
-          {
-            "x": 579,
-            "y": 251,
-            "r": 9
-          },
-          {
-            "x": 704,
-            "y": 239,
-            "r": 8
-          }
-        ]
-      }
-    },
-    {
-      "id": "motion-eyes-shutdown-010",
-      "sceneId": "scene_010",
-      "after": "You jam the wrench’s prybar behind the wire and pull with all your strength. The thrusters cut out, the bot falls down with a THUNK, and its eyes fade from angry red to a soft blue before going dark.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-010.webp",
-      "alt": "The Construction Bot sits powerless beside its open service panel, with its main power cable disconnected. Its eyes turn blue, then dark.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-shutdown",
-        "eyes": [
-          {
-            "x": 579,
-            "y": 263,
-            "r": 10
-          },
-          {
-            "x": 718,
-            "y": 238,
-            "r": 10
-          }
-        ]
-      }
-    },
-    {
-      "id": "motion-eyes-shutdown-014",
-      "sceneId": "scene_014",
-      "after": "You shove the hammer aside, slide in close, and swing the hammer face of The Can Opener into the bot’s knee over and over. The bot tips, catches itself with a little blast from its thrusters, and tips again. One more hit from above, right behind the head, and it sits down with a THUNK. Its eyes fade from angry red to soft blue, then go dark.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-014.webp",
-      "alt": "The Construction Bot sits down with its knee and head housing damaged after the shield charge. Its eyes turn blue, then dark.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-shutdown",
-        "eyes": [
-          {
-            "x": 675,
-            "y": 226,
-            "r": 10
-          },
-          {
-            "x": 828,
-            "y": 240,
-            "r": 10
-          }
-        ]
-      }
-    },
-    {
-      "id": "motion-eyes-shutdown-015",
-      "sceneId": "scene_015",
-      "after": "The bot winds up for one more swing…and just stops. Its arms lower, its thrusters sputter out, and its eyes fade from angry red to soft blue, then go dark.",
-      "kind": "scene",
-      "src": "/images/story-motion/robot-scene-015.webp",
-      "alt": "The intact Construction Bot lowers its arms as its power runs out after striking the shield. Its eyes turn blue, then dark.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "eyes-shutdown",
-        "eyes": [
-          {
-            "x": 773,
-            "y": 237,
-            "r": 10
-          },
-          {
-            "x": 901,
-            "y": 263,
-            "r": 9
-          }
-        ]
-      }
+      "height": 1024
     }
   ],
   "summoned_mage": [
     {
-      "id": "01-the-spell-lands",
-      "sceneId": "scene_015",
-      "after": "“I’m fine, I’m better than fine!” She scrambles up and now she’s laughing. “Do you know what the best mage in {world_name} can do right now? Light a lamp, if she’s had a good breakfast. And you just put a hole in a MOUNTAIN! The seers were right…they were really right!”",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/01-the-spell-lands.webp",
-      "alt": "The cloaked hero and Elliana react to a smoking hole in the cave wall, with sunlight pouring through.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "rubble"
-      }
-    },
-    {
-      "id": "02-bridge-bandits",
-      "sceneId": "scene_019",
-      "after": "They’ve got long striped tails and flour sacks over their heads with eye holes cut in them, except one of them cut his eye holes in the wrong spot and has to keep turning his head sideways to see you. One has a pitchfork, one has a broom, and the smallest one is holding…a soup ladle?",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/02-bridge-bandits.webp",
-      "alt": "Three raccoon bandits block the bridge with a pitchfork, broom, and soup ladle while Elliana and the cloaked hero look on.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "03-willowmere",
-      "sceneId": "scene_034",
-      "after": "Washing lines are strung between the houses and the clothes on them are slowly turning round and round in the air, like they got stuck halfway through washing themselves. A long line of people with buckets stretches toward the middle of town, and the street lamps keep flickering on…and off…and on.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/03-willowmere.webp",
-      "alt": "Willowmere at sunset, with moss-roofed round homes, stalled floating carts, and beastfolk using ladders.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "04-honey-and-the-spark",
-      "sceneId": "scene_049",
-      "after": "He launches out of your lap and chases the spark all the way around the campfire, trilling at the top of his lungs, catches it, eats it, does a loop in the air, then zooms back and hovers right in front of your face waiting for another one.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/04-honey-and-the-spark.webp",
-      "alt": "The cloaked hero makes a tiny spark while Honey chases it around the campfire.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "honey",
-        "base": "/images/story-motion/honey-background.webp",
-        "sprite": "/images/story-motion/honey-sprite.webp"
-      }
-    },
-    {
-      "id": "05-bernard",
-      "sceneId": "scene_036",
-      "after": "Bernard comes around the counter, crouches down until his eyes are level with yours, and holds out a honey bun. It’s still warm, and it’s the best thing you’ve ever tasted, no contest.",
-      "kind": "character",
-      "src": "/images/stories/summoned_mage/illustrations/05-bernard.webp",
-      "alt": "Bernard, a friendly brown bear-folk baker, offers a honey bun and carries a black frying pan.",
+      "id": "elliana",
+      "sceneId": "scene_005",
+      "after": "“For one thing, you look different from anyone I have ever met. Where is your tail?”",
+      "kind": "specs",
+      "src": "/images/stories/summoned_mage/sketches/elliana.webp",
+      "alt": "Elliana: purple hair, cat ears, yellow eyes and a fluffy tail, in practical traveling clothes.",
       "width": 1024,
       "height": 1536
     },
     {
-      "id": "06-gilly",
-      "sceneId": "scene_035",
-      "after": "A fox-folk girl slides out from under the cart. She’s got red fur, a big bushy tail, goggles pushed up on her forehead, a smear of grease on her nose, and a wrench in each hand.",
-      "kind": "character",
-      "src": "/images/stories/summoned_mage/illustrations/06-gilly.webp",
-      "alt": "Gilly, a red fox-folk mechanic with goggles and a grease smudge, holds two wrenches.",
-      "width": 1024,
-      "height": 1536
-    },
-    {
-      "id": "07-warm-and-calm",
-      "sceneId": "scene_031",
-      "after": "Gordo climbs down from his tree with his mouth hanging open.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/07-warm-and-calm.webp",
-      "alt": "The cloaked hero sits among three sleeping, moss-covered tuskers as Gordo climbs down from his tree.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "08-the-first-syphon",
-      "sceneId": "scene_040",
-      "after": "It drifts right up to the glow, wraps its ribbons around the light, and drinks. You can actually see the light flow into it. For a second the creature glows a little, and whatever it was drinking from goes dark.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/08-the-first-syphon.webp",
-      "alt": "A pale, faceless syphon wraps ribbons around a street lantern and draws its light into itself.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "syphon",
-        "base": "/images/story-motion/syphon-dark.webp"
-      }
-    },
-    {
-      "id": "09-the-source",
-      "sceneId": "scene_057",
-      "after": "Syphons are rising up out of it one after another in a slow steady stream, like bubbles in a glass. There are already hundreds of them in here, hanging up near the ceiling as thick as fog.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/09-the-source.webp",
-      "alt": "A huge golden summoning circle glows below a high cavern ledge, with pale syphons rising toward the ceiling.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "10-a-table-at-the-spoon",
+      "id": "honey",
       "sceneId": "scene_037",
       "after": "“That’s Honey,” Bernard says. “You can probably guess how he got the name. He’s a puffkin, doesn’t belong to anybody, just turned up a while back and started stealing my buns.” He watches Honey settle into your hair like it’s a nest. “Looks like he belongs to you now. Puffkins can’t stay away from magic, and you’re the most magic thing he’s ever seen.”",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/10-a-table-at-the-spoon.webp",
-      "alt": "Honey steals a bun atop the hero’s raised hood while Bernard, Gilly and Elliana gather at the Fancy Spoon table.",
+      "kind": "specs",
+      "src": "/images/stories/summoned_mage/sketches/honey.webp",
+      "alt": "Honey the puffkin: a small round furry creature with stubby wings and a long fluffy tail.",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "syphon",
+      "sceneId": "scene_040",
+      "after": "“A syphon,” Elliana whispers. “That’s what we call them. They come every night.”",
+      "kind": "specs",
+      "src": "/images/stories/summoned_mage/sketches/syphon.webp",
+      "alt": "Syphon: a pale faceless creature with moth-like wings and long trailing ribbons.",
       "width": 1536,
       "height": 1024
-    },
-    {
-      "id": "11-feeding-time",
-      "sceneId": "scene_042",
-      "after": "The rock goes straight through the syphon and it bursts apart like a dandelion when you blow on it. The pale fluff hangs in the air, swirls around, and slowly pulls itself back together a good ways farther off. It gives itself a little shake, then drifts away toward the hills like nothing happened, and the others follow it.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/11-feeding-time.webp",
-      "alt": "A thrown rock scatters a syphon into pale dandelion-like fluff while Elliana watches the cloaked hero.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "12-campfire",
-      "sceneId": "scene_046",
-      "after": "Bernard builds a fire the regular way, with sticks. Then he pulls out the frying pan, and that’s the end of anybody worrying about anything for a while. Honey eats four pancakes and then sits in the pan.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/12-campfire.webp",
-      "alt": "Bernard, Gilly, Elliana and the cloaked hero share a campfire while tiny Honey sits in a frying pan on the ground.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "13-the-crack",
-      "sceneId": "scene_056",
-      "after": "It takes all three of you pulling on his arms and one very unhappy minute, and then Bernard pops through like a cork out of a bottle and lands on top of everybody. He checks the pastries first. They’re fine.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/13-the-crack.webp",
-      "alt": "Gilly, Elliana and the cloaked hero help pull Bernard through a narrow crack in the rock.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "14-the-hollow-hills",
-      "sceneId": "scene_054",
-      "after": "And then you see it. In the side of the biggest hill there’s a cave mouth as tall as a house, with broken stone pillars on either side.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/14-the-hollow-hills.webp",
-      "alt": "A washed-out trail leads through the gray Hollow Hills to a tall cave entrance between broken pillars.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "15-the-broken-door",
-      "sceneId": "scene_055",
-      "after": "It used to be a door. It’s a huge round slab of stone twice as tall as Bernard, carved all over with symbols in rings inside of rings, just like the drawing in Elliana’s book. And it’s cracked right down the middle, the two halves leaning apart with a gap between them wide enough to walk through. The symbols must have glowed once, but now they’re dark.",
-      "kind": "scene",
-      "src": "/images/stories/summoned_mage/illustrations/15-the-broken-door.webp",
-      "alt": "A huge round stone seal with concentric carvings leans apart along a crumbly central crack.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "motion-candles-004",
-      "sceneId": "scene_004",
-      "after": "You look down and notice the candles are all alight.",
-      "kind": "scene",
-      "src": "/images/story-motion/candles.webp",
-      "alt": "Three candles catch light one after another.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "candles"
-      }
-    },
-    {
-      "id": "motion-globes-016",
-      "sceneId": "scene_016",
-      "after": "You tap one too, and it flares up so bright you both see spots for a second.",
-      "kind": "scene",
-      "src": "/images/story-motion/door-globes.webp",
-      "alt": "A weak glow-globe flickers; its neighbor brightens and settles.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "globes"
-      }
-    },
-    {
-      "id": "motion-circle-064",
-      "sceneId": "scene_064",
-      "after": "The golden light of the circle folds inward one ring at a time, from the outside to the middle, until the last ring shrinks down to one bright point that hangs there for a second…and then goes out.",
-      "kind": "scene",
-      "src": "/images/story-motion/circle.webp",
-      "alt": "Golden rings fold inward to one point of light, then go out.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "circle"
-      }
-    },
-    {
-      "id": "motion-circle-065",
-      "sceneId": "scene_065",
-      "after": "The golden light of the circle folds inward one ring at a time until the last ring shrinks down to a single bright point, hangs there for a second, and goes out.",
-      "kind": "scene",
-      "src": "/images/story-motion/circle.webp",
-      "alt": "Golden rings fold inward to one point of light, then go out.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "circle"
-      }
     }
   ],
   "space_walker": [
     {
-      "id": "01-the-portal",
-      "sceneId": "scene_001",
-      "after": "You spin around and get a really good view out the windows. “Are those stars…where the heck did I end up…is this a spaceship?” you say as you look out at the vastness of space and stars.",
-      "alt": "The fully covered explorer lands in a metal corridor and looks out at the stars through a wide window.",
+      "id": "shuttle-specs",
+      "sceneId": "scene_003",
+      "after": "You open the door to the craft and take a closer look inside. You see 2 seats up front with flight controls and screens you can’t really understand. In the back, there are 2 benches along the walls and what look like blasters of some sort. Amazing!",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/illustrations/shuttle-specs.webp",
+      "alt": "Annotated diagram of the small shuttle, showing engines, viewport, landing skids and tow cable.",
       "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/01-the-portal.webp"
+      "height": 1024
     },
     {
-      "id": "02-meet-the-crew",
+      "id": "shuttle-specs",
+      "sceneId": "scene_004",
+      "after": "You open the door to the craft and take a closer look inside. You see 2 seats up front with flight controls and screens you can’t really understand. In the back, there are 2 benches along the walls and what look like blasters of some sort. Amazing!",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/illustrations/shuttle-specs.webp",
+      "alt": "Annotated diagram of the small shuttle, showing engines, viewport, landing skids and tow cable.",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "captain-aster",
       "sceneId": "scene_006",
       "after": "All of them are dressed the same, in loose-fitting grey jumpsuits with zippers down the middle and patches everywhere.",
-      "alt": "Captain Aster, Percy at the flight controls, and Trace gather on the ship’s bridge in patched gray jumpsuits.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/02-meet-the-crew.webp"
+      "kind": "specs",
+      "src": "/images/stories/space_walker/sketches/captain-aster.webp",
+      "alt": "The tall blue captain with wide ears, wearing a patched gray crew jumpsuit.",
+      "width": 1024,
+      "height": 1536
     },
     {
-      "id": "03-the-new-crewmate",
-      "sceneId": "scene_029",
-      "after": "You put it on right there, over your clothes. Did I mention it’s about three sizes too big? It’s about three sizes too big. You have to roll the sleeves up four times.",
-      "alt": "The explorer tries on an oversized crew jumpsuit while Captain Aster, Percy, and Trace look on.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/03-the-new-crewmate.webp"
+      "id": "percy",
+      "sceneId": "scene_006",
+      "after": "All of them are dressed the same, in loose-fitting grey jumpsuits with zippers down the middle and patches everywhere.",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/sketches/percy.webp",
+      "alt": "The pilot with wild yellow hair, two eyes on antenna stalks and a patched gray crew jumpsuit.",
+      "width": 1024,
+      "height": 1536
     },
     {
-      "id": "04-the-engine-room",
-      "sceneId": "scene_032",
-      "after": "You sit down on the floor beside him with your notebook, and for a while the two of you just watch the light. You draw it. Bright, dim. Bright, dim.",
-      "alt": "The explorer sketches the blue power core beside Trace while a small solar-panel maintenance robot carries an oil can.",
+      "id": "rescue-corps-starship-specs",
+      "sceneId": "scene_009",
+      "after": "“We should start at the beginning,” he says. “This ship belongs to the Rescue Corps. We are not soldiers, and we are not explorers. We are a rescue ship. We go where people need help, and lately, {hero_name}, a great many people have needed help, because—”",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/illustrations/rescue-corps-starship-specs.webp",
+      "alt": "Annotated diagram of the Rescue Corps ship, with its observation deck, engines, main emitter and shuttle bay.",
       "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/04-the-engine-room.webp",
-      "motion": {
-        "type": "core"
-      }
-    },
-    {
-      "id": "05-everyone-aboard",
-      "sceneId": "scene_023",
-      "after": "Afterward, the cargo bay is full of blankets and hot drinks and tired voices. A tall robot rolls through on a pair of treads with a stack of blankets balanced on its forklift claws. It’s got a solar panel on its head, one big camera eye, and a round speaker in its chest, and every time it hands somebody a blanket, the speaker announces, “CARGO SECURED.” Nobody corrects it.",
-      "alt": "The tracked cargo bot hands a blanket to a young gray-eared passenger among rescued alien families.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/05-everyone-aboard.webp"
-    },
-    {
-      "id": "06-off-the-ice",
-      "sceneId": "scene_045",
-      "after": "She opens the case. It’s full of glowing data crystals.",
-      "alt": "Dr Wren, wrapped in three blankets, opens a silver case of glowing data crystals while Captain Aster listens.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/06-off-the-ice.webp"
-    },
-    {
-      "id": "07-keeper-cobble",
-      "sceneId": "scene_050",
-      "after": "They’re very large, and very old, and very wrinkly, with a great domed shell on their back and a blanket over their knees. They’ve got a crystal in one hand, and they’re singing along with it…to an open drawer of seeds.",
-      "alt": "Keeper Cobble sings with a glowing crystal in hand beside an open seed drawer in their lamplit room.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/07-keeper-cobble.webp"
-    },
-    {
-      "id": "08-i-love-tight",
-      "sceneId": "scene_017",
-      "after": "Rock fills the window on both sides. You could read the writing on it, if rocks had writing. Something scrapes along the bottom of the ship with a long, slow SCREEEECH that you feel in your teeth.",
-      "alt": "The Rescue Corps ship squeezes between jagged space rocks, scraping sparks from its hull.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/08-i-love-tight.webp"
-    },
-    {
-      "id": "09-belts",
-      "sceneId": "scene_021",
-      "after": "And that’s how you end up sprinting through a tumbling spaceship next to a synthoid, a bird, and a very small engineer, with every single one of you holding your pants up with one hand.",
-      "alt": "The explorer, Captain Thyme, Ratchet and Trace run through a tilting corridor while holding up their trousers.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/09-belts.webp"
-    },
-    {
-      "id": "10-one-more",
-      "sceneId": "scene_052",
-      "after": "A metal hand closes around the back of your jumpsuit.",
-      "alt": "Trace grips the back of the explorer’s jumpsuit as a hull breach pulls an archive crate into space.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/10-one-more.webp"
-    },
-    {
-      "id": "11-the-convoy",
-      "sceneId": "scene_057",
-      "after": "It fills half the window. There’s no screen in the way, and no dot for scale. It’s an ocean of darkness, with the stars just stopping at its edge, and it’s moving away from you slowly, like a whale that hasn’t noticed the minnows. Twelve small ships hang helpless in the dark behind it.",
-      "alt": "Twelve stranded convoy ships hang against the World-Eater’s immense starless silhouette as the rescue ship approaches.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/11-the-convoy.webp"
-    },
-    {
-      "id": "12-catch",
-      "sceneId": "scene_060",
-      "after": "The shuttle goes in through the doors, bounces twice, and skids the whole length of the bay in a shower of sparks. The cargo bot rolls out of the way just in time. Behind you, the tow cable pulls tight, and the twelfth ship gets dragged along in the {world_name}’s shadow. The big ship’s engines cough, and catch, and ROAR, and she swings up and out of the cold with every light on board flickering.",
-      "alt": "The shuttle skids across the bay on its landing skids, throwing sparks as the cargo bot moves aside.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/12-catch.webp"
-    },
-    {
-      "id": "13-hold-on-to-something",
-      "sceneId": "scene_062",
-      "after": "“I have NOODLES in my EYES!” Percy shouts. “I have a LOT of eyes!”",
-      "alt": "Percy floats above the pilot’s chair with noodles tangled around their eye stalks while Captain Aster holds a ceiling rail.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/13-hold-on-to-something.webp"
-    },
-    {
-      "id": "14-stung",
-      "sceneId": "scene_077",
-      "after": "You don’t hear it, because there’s no sound in space. But you feel it, in your ribs, in the deck, in the air…a huge, low note from something that has never once been hurt, finding out what it’s like. A crack of white light runs across the darkness from one side to the other, like lightning across a night sky.",
-      "alt": "A thin white beam from the rescue ship strikes the World-Eater’s red opening as a crack of light crosses its surface.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/14-stung.webp",
-      "motion": {
-        "type": "beam",
-        "base": "/images/story-motion/stung-quiet.webp"
-      }
-    },
-    {
-      "id": "15-the-wall-of-names",
-      "sceneId": "scene_078",
-      "after": "Captain Aster comes to stand beside you.",
-      "alt": "The explorer and Captain Aster stand beside Harbor’s flower-lined memorial wall as an artisan carves beneath SOLARIS.",
-      "width": 1536,
-      "height": 1024,
-      "kind": "scene",
-      "src": "/images/stories/space_walker/illustrations/15-the-wall-of-names.webp"
+      "height": 1024
     },
     {
       "id": "genesis-specs",
@@ -836,46 +165,6 @@
       "height": 1024
     },
     {
-      "id": "stasis-specs",
-      "sceneId": "scene_047",
-      "after": "You and Trace take the shuttle across. There are two ways in. One is the main hatch, up near the front. The other is a cargo door at the back, which has already been torn half open.",
-      "kind": "specs",
-      "src": "/images/stories/space_walker/illustrations/stasis-specs.webp",
-      "alt": "Annotated diagram of the ancient windowless Stasis, showing the engine, main hatch and torn cargo door.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "rescue-corps-starship-specs",
-      "sceneId": "scene_009",
-      "after": "“We should start at the beginning,” he says. “This ship belongs to the Rescue Corps. We are not soldiers, and we are not explorers. We are a rescue ship. We go where people need help, and lately, {hero_name}, a great many people have needed help, because—”",
-      "kind": "specs",
-      "src": "/images/stories/space_walker/illustrations/rescue-corps-starship-specs.webp",
-      "alt": "Annotated diagram of the Rescue Corps ship, with its observation deck, engines, main emitter and shuttle bay.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "shuttle-specs",
-      "sceneId": "scene_003",
-      "after": "You open the door to the craft and take a closer look inside. You see 2 seats up front with flight controls and screens you can’t really understand. In the back, there are 2 benches along the walls and what look like blasters of some sort. Amazing!",
-      "kind": "specs",
-      "src": "/images/stories/space_walker/illustrations/shuttle-specs.webp",
-      "alt": "Annotated diagram of the small shuttle, showing engines, viewport, landing skids and tow cable.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
-      "id": "shuttle-specs",
-      "sceneId": "scene_004",
-      "after": "You open the door to the craft and take a closer look inside. You see 2 seats up front with flight controls and screens you can’t really understand. In the back, there are 2 benches along the walls and what look like blasters of some sort. Amazing!",
-      "kind": "specs",
-      "src": "/images/stories/space_walker/illustrations/shuttle-specs.webp",
-      "alt": "Annotated diagram of the small shuttle, showing engines, viewport, landing skids and tow cable.",
-      "width": 1536,
-      "height": 1024
-    },
-    {
       "id": "shuttle-specs",
       "sceneId": "scene_013",
       "after": "The shuttle is a small, stubby ship with two seats up front and two benches in the back, and you can’t believe you actually get to ride in it.",
@@ -886,56 +175,44 @@
       "height": 1024
     },
     {
-      "id": "motion-stars-027",
-      "sceneId": "scene_027",
-      "after": "You lie down on your back on the floor and look at more stars than you knew existed.",
-      "kind": "scene",
-      "src": "/images/story-motion/observation.webp",
-      "alt": "Stars drift slowly across the observation deck’s ceiling window.",
+      "id": "cargo-bot",
+      "sceneId": "scene_023",
+      "after": "Afterward, the cargo bay is full of blankets and hot drinks and tired voices. A tall robot rolls through on a pair of treads with a stack of blankets balanced on its forklift claws. It’s got a solar panel on its head, one big camera eye, and a round speaker in its chest, and every time it hands somebody a blanket, the speaker announces, “CARGO SECURED.” Nobody corrects it.",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/sketches/cargo-bot.webp",
+      "alt": "Cargo robot diagram: forklift claws, treads, camera eye, chest speaker and a head-mounted solar panel.",
       "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "stars"
-      }
+      "height": 1024
     },
     {
-      "id": "motion-ice-043",
-      "sceneId": "scene_043",
-      "after": "The shuttle skims out over the flat so low it kicks up a tail of snow. On your screen, new black lines open up underneath it and chase it across the ice like something alive.",
-      "kind": "scene",
-      "src": "/images/story-motion/scanner.webp",
-      "alt": "Black fractures spread beneath the shuttle’s route on the ice scanner.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "ice"
-      }
+      "id": "energy-core",
+      "sceneId": "scene_032",
+      "after": "“The power core,” says Trace. He’s standing next to it with his hands behind his back, exactly the way the Captain stands. “It is sometimes called the heart of the ship. That is not accurate. But I understand why it is said.”",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/sketches/energy-core.webp",
+      "alt": "Energy core diagram: blue power cells inside a tall glass column with a metal supporting frame.",
+      "width": 1024,
+      "height": 1536
     },
     {
-      "id": "motion-crystals-048",
-      "sceneId": "scene_048",
-      "after": "Both walls are shelves, from the floor all the way up to a ceiling lost in the shadows, and every shelf is filled with crystals. They’re about the size of your thumb, and each one glows a slightly different color. There must be millions of them.",
-      "kind": "scene",
-      "src": "/images/story-motion/crystals.webp",
-      "alt": "Rows of memory crystals glow softly in different colors.",
-      "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "crystals"
-      }
+      "id": "maintenance-bot",
+      "sceneId": "scene_032",
+      "after": "The little maintenance robot comes shuffling past with its oil can, and this time you actually get a good look at it. It’s small and blocky, with square eyes, a painted-on smile, and a lightning bolt on its chest. There’s a tiny solar panel on top of its head, and it’s tilted toward the power core, like a flower leaning toward the sun.",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/sketches/maintenance-bot.webp",
+      "alt": "Small maintenance robot with square eyes, a lightning bolt on its chest and a solar panel on its head.",
+      "width": 1199,
+      "height": 1312
     },
     {
-      "id": "motion-transfer-061",
-      "sceneId": "scene_061",
-      "after": "“Ten. Eleven,” Percy calls over the comm. “Number twelve’s not catching! She needs more, and we’re out of time!”",
-      "kind": "scene",
-      "src": "/images/story-motion/transfer.webp",
-      "alt": "Eleven rescue ships regain engine power; the twelfth remains dark.",
+      "id": "stasis-specs",
+      "sceneId": "scene_047",
+      "after": "You and Trace take the shuttle across. There are two ways in. One is the main hatch, up near the front. The other is a cargo door at the back, which has already been torn half open.",
+      "kind": "specs",
+      "src": "/images/stories/space_walker/illustrations/stasis-specs.webp",
+      "alt": "Annotated diagram of the ancient windowless Stasis, showing the engine, main hatch and torn cargo door.",
       "width": 1536,
-      "height": 1024,
-      "motion": {
-        "type": "transfer"
-      }
+      "height": 1024
     }
   ]
 }

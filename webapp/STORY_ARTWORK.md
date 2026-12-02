@@ -1,5 +1,24 @@
 # Printed story artwork
 
+## Current selection — December 1, 2026
+
+The reader now uses only static art based on Jeff and Ollie’s original sketches:
+6 Can Opener inserts plus its original header blueprint, 3 Summoned Mage inserts,
+and 12 Space Walker inserts (including alternative ship-introduction routes).
+The library, door animations and welcome/intro artwork are unchanged.
+
+The source-photo/master inventory and retired placement manifest live in
+`artwork/sketch-only-2026-12-01/` at the repository root. No assets were deleted.
+New optimized copies retain alpha transparency and the existing parchment blend,
+enlarged viewer and pinch zoom. Original story files are untouched. Saved image
+positions fall back to their stored paragraph when an illustration is retired.
+
+See that folder’s `SKETCH_IDEAS.md` for optional future drawings and deliberate
+omissions. The implementation and historical integration notes below describe
+the larger set before this selection change.
+
+## Historical integration notes
+
 The reader supports a scene's existing header image plus illustrated inserts between body paragraphs. The Can Opener blueprint remains under its original scene title. The Tech Hero set adds 18 narrative/color-tool drawings and four annotated bot designs at five introduction points (Construction Bot has two alternative introduction routes).
 
 ## Placement and content preservation
